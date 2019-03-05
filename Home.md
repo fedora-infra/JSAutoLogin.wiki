@@ -1,1 +1,1 @@
-Welcome to the JSAutoLogin wiki! BY: MOHAMMED ISRAIL
+Welcome to the JSAutoLogin wiki!
